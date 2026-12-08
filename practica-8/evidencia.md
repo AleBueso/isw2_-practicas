@@ -3,8 +3,7 @@
 ## 1. Run en verde
 
 Captura del run de GitHub Actions en verde:
-
-<!-- ARRASTRA AQUÍ LA CAPTURA DEL RUN EN VERDE -->
+<img width="886" height="449" alt="image" src="https://github.com/user-attachments/assets/b6d26eec-5e71-4156-9b0d-c6ff3fa34152" />
 
 Todos los runs: https://github.com/AleBueso/isw2_-practicas/actions
 
