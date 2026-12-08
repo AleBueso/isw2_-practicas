@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el código
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Correr los tests de la práctica 5
+        run: node --test practica-5/tests/pedido.test.js
+
+      - name: Revisar que estén los entregables
+        run: |
+          test -f practica-5/DIAGNOSTICO.md
+          test -f practica-6/arquitectura.md
+          test -f practica-7/adr-001-arquitectura.md
+          echo "Todos los entregables están en el repo"
+
+      - name: Revisar el token en el README
+        run: grep -q "LEARN-CAP-1E72416E" README.md
